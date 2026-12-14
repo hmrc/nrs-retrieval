@@ -13,7 +13,7 @@ lazy val scoverageSettings = {
   )
 }
 
-val bootstrapPlayVersion = "10.7.0"
+val bootstrapPlayVersion = "10.9.0"
 val currentScalaVersion = "3.3.5"
 lazy val appDependencies: Seq[ModuleID] = compile ++ test()
 lazy val appDependenciesIt: Seq[ModuleID] = it()
@@ -25,7 +25,7 @@ lazy val compile = Seq(
 )
 def test(scope: String = "test"): Seq[ModuleID] = Seq(
   "uk.gov.hmrc" %% "bootstrap-test-play-30" % bootstrapPlayVersion % scope,
-  "org.scalatest" %% "scalatest" % "3.2.19" % scope,
+  "org.scalatest" %% "scalatest" % "3.2.20" % scope,
   "org.playframework" %% "play-test" % current % scope,
   "org.scalatestplus" %% "mockito-5-12" % "3.2.19.0" % scope,
   "com.vladsch.flexmark" % "flexmark-all" % "0.64.8" % scope
